@@ -19,7 +19,7 @@ const DATA_SPONSORS = path.join(ROOT, 'data', 'sponsors');
 const IMG_SPONSORS = path.join(ROOT, 'data', 'sponsors-img');
 
 /** Domain used to resolve relative avatar paths in output */
-const DOMAIN = 'https://raw-f.520pro.top';
+const DOMAIN = 'https://friends-data.520pro.top';
 
 /** Suffix appended to description when a site is marked as suspected offline. */
 const DOWN_SUFFIX = '（此站点疑似下线）';
